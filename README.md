@@ -7,12 +7,3 @@ Fiz isto por hobby, para a mesa de RPG que jogo com uns amigos em Athanor, um ce
 A ficha é só para roleplay e não tem atributos nem regras de jogo. Tudo roda no navegador e o personagem fica salvo ali mesmo.
 
 Está no ar em <https://athanorpg.vercel.app>.
-
-## Rodar localmente
-
-```bash
-npm install
-npm run dev
-```
-
-Detalhes técnicos estão em [docs/DESENVOLVIMENTO.md](docs/DESENVOLVIMENTO.md). Para mexer no conteúdo do cenário, veja [docs/DADOS.md](docs/DADOS.md).
